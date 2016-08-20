@@ -1,5 +1,5 @@
 # Getting started
-The modification gets distributed over the Steam Workshop: [#747838984](http://steamcommunity.com/sharedfiles/filedetails/?id=747838984)
+The modification gets distributed over the Steam Workshop: [#747838984](http://steamcommunity.com/sharedfiles/filedetails/?id=747838984)<br/>
 Subscribe to it, after that you are able to load the game inside _TableTopSimulator_.
 
 You may now put the box and the display card inside the bag, then right click to the bag and save it to your chest.
