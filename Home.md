@@ -9,3 +9,4 @@ From now on you are able to spawn the tool from your chest to any game. After sp
 The box automatically counts and displays the pip frequencies of dices inside a wooden box. Every object that has its type attribute set to _Dice_ will be considered (this also applies to custom objects).
 
 ![Usage showcase](http://i.imgur.com/dJrfMDV.jpg)
+![Operation showcase](http://i.imgur.com/44p8PAm.gif)
